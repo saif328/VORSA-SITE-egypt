@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+  font-family: Cairo, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #fff;
+  text-align: center;
+}
+
+header {
+  padding: 25px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+}
+
+.app-card {
+  background: #111827;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.btn {
+  display: block;
+  margin: 15px auto;
+  padding: 15px;
+  background: #22c55e;
+  color: #000;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.download { background: #38bdf8; }
+.whatsapp { background: #25D366; }
+.telegram { background: #229ED9; }
+
+nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #020617;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+}

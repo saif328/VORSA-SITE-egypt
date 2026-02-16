@@ -1,0 +1,1 @@
+document.addEventListener('gesturestart', e => e.preventDefault());
